@@ -1,5 +1,11 @@
 # Echo 官方文件实时下载加速
 
+**项目已于 2026-11-29 归档，停止维护和发布。** 旧版安装程序已撤回公开下载。需要下载 Echo 的用户请直接打开自己的 `https://dl.echo.ac/<token>` 官方链接。
+
+## 历史运行说明
+
+以下记录保留归档前的架构、发布步骤与验收结果。
+
 入口：[dl.echo.screenshare.cn](https://dl.echo.screenshare.cn)。推荐粘贴自己的 `https://dl.echo.ac/<token>` 官方原始下载入口；也兼容有效的 `https://builds.echo.ac/echo.exe?...` 完整地址。实时读取官方当前文件，通过腾讯云 EdgeOne 传输。页面沿用 Screenshare 主站的蓝黑、浅色风格与真实 Logo。
 
 ## 下载与版本保证
